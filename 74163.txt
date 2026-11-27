@@ -1,0 +1,31 @@
+library ieee;
+use ieee.std_logic_1164.all;
+use ieee.std_logic_unsigned.all;
+entity counter163 is
+  port(clk,clrn,ldn,enp,ent:in std_logic;
+                          d:in std_logic_vector(3 downto 0);
+								  q:buffer std_logic_vector(3 downto 0);
+								rco:out std_logic);
+end counter163;
+architecture rtl of counter163 is
+begin
+  rco<='1' when q="1111" and ent='1' else'0';
+  process(clk)
+variable count:std_logic_vector(3 downto 0);
+begin
+if(clk='1')then
+if clrn='0'then
+count:="0000";
+elsif ldn='0'then
+count:=d;
+elsif((enp and ent)='1')then
+if(count="1111")then
+count:="0000";
+else
+count:=count+1;
+end if;
+end if;
+end if;
+q<=count;
+end process;
+end rtl;  

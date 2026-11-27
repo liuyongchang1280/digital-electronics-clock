@@ -1,0 +1,140 @@
+# -------------------------------------------------------------------------- #
+#
+# Copyright (C) 1991-2013 Altera Corporation
+# Your use of Altera Corporation's design tools, logic functions 
+# and other software and tools, and its AMPP partner logic 
+# functions, and any output files from any of the foregoing 
+# (including device programming or simulation files), and any 
+# associated documentation or information are expressly subject 
+# to the terms and conditions of the Altera Program License 
+# Subscription Agreement, Altera MegaCore Function License 
+# Agreement, or other applicable license agreement, including, 
+# without limitation, that your use is for the sole purpose of 
+# programming logic devices manufactured by Altera and sold by 
+# Altera or its authorized distributors.  Please refer to the 
+# applicable agreement for further details.
+#
+# -------------------------------------------------------------------------- #
+#
+# Quartus II 32-bit
+# Version 13.1.0 Build 162 10/23/2013 SJ Full Version
+# Date created = 18:41:48  May 20, 2024
+#
+# -------------------------------------------------------------------------- #
+#
+# Notes:
+#
+# 1) The default values for assignments are stored in the file:
+#		VHDL_assignment_defaults.qdf
+#    If this file doesn't exist, see file:
+#		assignment_defaults.qdf
+#
+# 2) Altera recommends that you do not modify this file. This
+#    file is updated automatically by the Quartus II software
+#    and any changes you make may be lost or overwritten.
+#
+# -------------------------------------------------------------------------- #
+
+
+set_global_assignment -name FAMILY "Cyclone IV E"
+set_global_assignment -name DEVICE EP4CE10E22C8
+set_global_assignment -name TOP_LEVEL_ENTITY sx2
+set_global_assignment -name ORIGINAL_QUARTUS_VERSION 13.1
+set_global_assignment -name PROJECT_CREATION_TIME_DATE "18:41:48  MAY 20, 2024"
+set_global_assignment -name LAST_QUARTUS_VERSION 13.1
+set_global_assignment -name PROJECT_OUTPUT_DIRECTORY output_files
+set_global_assignment -name MIN_CORE_JUNCTION_TEMP 0
+set_global_assignment -name MAX_CORE_JUNCTION_TEMP 85
+set_global_assignment -name ERROR_CHECK_FREQUENCY_DIVISOR 1
+set_global_assignment -name NOMINAL_CORE_SUPPLY_VOLTAGE 1.2V
+set_global_assignment -name EDA_SIMULATION_TOOL "ModelSim-Altera (Verilog)"
+set_global_assignment -name EDA_OUTPUT_DATA_FORMAT "VERILOG HDL" -section_id eda_simulation
+set_global_assignment -name EDA_GENERATE_FUNCTIONAL_NETLIST ON -section_id eda_simulation
+set_global_assignment -name STRATIX_DEVICE_IO_STANDARD "2.5 V"
+set_location_assignment PIN_106 -to y[0]
+set_location_assignment PIN_110 -to y[1]
+set_location_assignment PIN_103 -to y[2]
+set_location_assignment PIN_104 -to y[3]
+set_location_assignment PIN_98 -to y[4]
+set_location_assignment PIN_99 -to y[5]
+set_location_assignment PIN_86 -to y[6]
+set_location_assignment PIN_87 -to y[7]
+set_location_assignment PIN_90 -to clk
+set_global_assignment -name EDA_TEST_BENCH_ENABLE_STATUS TEST_BENCH_MODE -section_id eda_simulation
+set_global_assignment -name EDA_NATIVELINK_SIMULATION_TEST_BENCH shiyan -section_id eda_simulation
+set_global_assignment -name EDA_TEST_BENCH_NAME sx2 -section_id eda_simulation
+set_global_assignment -name EDA_DESIGN_INSTANCE_NAME NA -section_id sx2
+set_global_assignment -name EDA_TEST_BENCH_MODULE_NAME sx2 -section_id sx2
+set_global_assignment -name POWER_PRESET_COOLING_SOLUTION "23 MM HEAT SINK WITH 200 LFPM AIRFLOW"
+set_global_assignment -name POWER_BOARD_THERMAL_MODEL "NONE (CONSERVATIVE)"
+set_global_assignment -name EDA_TIME_SCALE "1 ps" -section_id eda_simulation
+set_global_assignment -name EDA_TEST_BENCH_NAME mux8_1 -section_id eda_simulation
+set_global_assignment -name EDA_DESIGN_INSTANCE_NAME NA -section_id mux8_1
+set_global_assignment -name EDA_TEST_BENCH_MODULE_NAME mux8_1 -section_id mux8_1
+set_global_assignment -name EDA_TEST_BENCH_NAME modulo_8_counter -section_id eda_simulation
+set_global_assignment -name EDA_DESIGN_INSTANCE_NAME NA -section_id modulo_8_counter
+set_global_assignment -name EDA_TEST_BENCH_MODULE_NAME modulo_8_counter -section_id modulo_8_counter
+set_global_assignment -name EDA_TEST_BENCH_NAME decode4_7 -section_id eda_simulation
+set_global_assignment -name EDA_DESIGN_INSTANCE_NAME NA -section_id decode4_7
+set_global_assignment -name EDA_TEST_BENCH_MODULE_NAME decode4_7 -section_id decode4_7
+set_global_assignment -name EDA_TEST_BENCH_FILE simulation/modelsim/VHDL.vho -section_id sx2
+set_global_assignment -name EDA_TEST_BENCH_FILE simulation/modelsim/VHDL.vho -section_id mux8_1
+set_global_assignment -name EDA_TEST_BENCH_FILE simulation/modelsim/VHDL.vho -section_id modulo_8_counter
+set_global_assignment -name EDA_TEST_BENCH_FILE simulation/modelsim/VHDL.vho -section_id decode4_7
+set_global_assignment -name EDA_TEST_BENCH_NAME shiyan -section_id eda_simulation
+set_global_assignment -name EDA_DESIGN_INSTANCE_NAME NA -section_id shiyan
+set_global_assignment -name EDA_TEST_BENCH_MODULE_NAME shiyan -section_id shiyan
+set_global_assignment -name EDA_TEST_BENCH_FILE simulation/modelsim/VHDL.vho -section_id shiyan
+set_global_assignment -name EDA_NETLIST_WRITER_OUTPUT_DIR "E:/Quartus/DTxs2/DTxs2/simulation/qsim/" -section_id eda_simulation
+set_global_assignment -name BDF_FILE Block1.bdf
+set_global_assignment -name VHDL_FILE decode_3to8.vhd
+set_global_assignment -name VECTOR_WAVEFORM_FILE decode_3to8.vwf
+set_global_assignment -name VHDL_FILE mux8_1.vhd
+set_global_assignment -name VHDL_FILE decode4_7.vhd
+set_global_assignment -name VHDL_FILE modulo_8_counter.vhd
+set_global_assignment -name VECTOR_WAVEFORM_FILE modulo_8_counter.vwf
+set_global_assignment -name BDF_FILE sx2.bdf
+set_global_assignment -name BDF_FILE dongtai.bdf
+set_global_assignment -name VECTOR_WAVEFORM_FILE sx2.vwf
+set_global_assignment -name VECTOR_WAVEFORM_FILE mux8_1.vwf
+set_global_assignment -name VECTOR_WAVEFORM_FILE decode4_7.vwf
+set_global_assignment -name VHDL_FILE count_sec.vhd
+set_global_assignment -name VHDL_FILE count_hour.vhd
+set_global_assignment -name VECTOR_WAVEFORM_FILE time.vwf
+set_global_assignment -name VHDL_FILE count_100.vhd
+set_global_assignment -name VECTOR_WAVEFORM_FILE count_100.vwf
+set_global_assignment -name BDF_FILE cun0.bdf
+set_global_assignment -name BDF_FILE c373.bdf
+set_global_assignment -name VECTOR_WAVEFORM_FILE Waveform3.vwf
+set_global_assignment -name VECTOR_WAVEFORM_FILE Waveform4.vwf
+set_global_assignment -name BDF_FILE register.bdf
+set_global_assignment -name VECTOR_WAVEFORM_FILE register.vwf
+set_global_assignment -name VHDL_FILE D818YMQ.vhd
+set_global_assignment -name VECTOR_WAVEFORM_FILE D818YMQ.vwf
+set_global_assignment -name VHDL_FILE mux3_1.vhd
+set_location_assignment PIN_66 -to an1
+set_location_assignment PIN_55 -to mode[0]
+set_location_assignment PIN_121 -to time[4]
+set_location_assignment PIN_52 -to mode[1]
+set_location_assignment PIN_91 -to clk1
+set_location_assignment PIN_112 -to time[0]
+set_location_assignment PIN_111 -to time[1]
+set_location_assignment PIN_115 -to time[2]
+set_location_assignment PIN_119 -to time[3]
+set_location_assignment PIN_126 -to time[5]
+set_location_assignment PIN_129 -to time[6]
+set_location_assignment PIN_67 -to en
+set_location_assignment PIN_75 -to rst
+set_global_assignment -name VECTOR_WAVEFORM_FILE mux3_1.vwf
+set_global_assignment -name VECTOR_WAVEFORM_FILE cu.vwf
+set_location_assignment PIN_133 -to time[7]
+set_global_assignment -name VHDL_FILE modulo_2_counter.vhd
+set_global_assignment -name VECTOR_WAVEFORM_FILE modulo_2_counter.vwf
+set_location_assignment PIN_64 -to enn
+set_global_assignment -name BDF_FILE DCF.bdf
+set_global_assignment -name VECTOR_WAVEFORM_FILE D.vwf
+set_global_assignment -name VECTOR_WAVEFORM_FILE C373.vwf
+set_global_assignment -name PARTITION_NETLIST_TYPE SOURCE -section_id Top
+set_global_assignment -name PARTITION_FITTER_PRESERVATION_LEVEL PLACEMENT_AND_ROUTING -section_id Top
+set_global_assignment -name PARTITION_COLOR 16764057 -section_id Top
+set_instance_assignment -name PARTITION_HIERARCHY root_partition -to | -section_id Top
